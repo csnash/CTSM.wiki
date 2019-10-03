@@ -1,0 +1,21 @@
+**Phase 1 Experiments (Started 10/3/2019)**
+
+Cases to run:
+* Base run
+* Maximum +Ksat change across CONUS
+* Maximum -Ksat change across CONUS
+
+Compset: I2000Clm50SpNldasGs
+* 2000_DATM%NLDAS2_CLM50%Sp_SICE_SOCN_MOSART_SGLC_SWAV
+* Nldas2 data atmosphere model
+* CLM5.0 Defaults (Satellite Phenology)
+* Runoff on (MOSART)
+* Glacier stubbed
+* Starting yr. 2000
+
+Model grid: nldas2_rnldas2_mnldas2
+* nldas2 land grid
+* nldas2 runoff grid
+* nldas ocean mask
+
+
