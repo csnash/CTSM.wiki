@@ -18,4 +18,6 @@ Model grid: nldas2_rnldas2_mnldas2
 * nldas2 runoff grid
 * nldas ocean mask
 
+Spin-up: https://escomp.github.io/ctsm-docs/doc/build/html/users_guide/running-special-cases/Spinning-up-the-Satellite-Phenology-Model-CLMSP-spinup.html
+* Run 50 (?) simulation years (1 year, 50x)
 
