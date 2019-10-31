@@ -2,6 +2,7 @@ All work done in /glade/work/cnash/
 CTSM versions live in CTSM repo
 * CTSM_control = forked from ESCOMP/CTSM github
 * future versions of CTSM with src code changes will be branched from my CTSM fork and put into separate folders here. 
+
 All cases live in cases_ctsm
 
 **Phase 1 Experiments (Started 10/3/2019)**
