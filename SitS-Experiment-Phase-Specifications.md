@@ -1,9 +1,9 @@
 **Phase 1 Experiments (Started 10/3/2019)**
 
 Cases to run:
-* Base run
-* Maximum +Ksat change across CONUS
-* Maximum -Ksat change across CONUS
+* Base run (p1c1) 
+* Maximum +Ksat change across CONUS (p1kup)
+* Maximum -Ksat change across CONUS (p1kdown)
 
 Compset: I2000Clm50SpNldasGs
 * 2000_DATM%NLDAS2_CLM50%Sp_SICE_SOCN_MOSART_SGLC_SWAV
